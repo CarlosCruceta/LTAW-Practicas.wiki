@@ -1,4 +1,4 @@
-Welcome to the LTAW-Practicas wiki!
+# Bienvenido a mi wiki de LTAW
 
-Hola esto es una prueba...
-estoy escribiendo texto...
+Aquí voy a documentar mis prácticas de la asignatura de **LTAW**
+
