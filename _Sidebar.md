@@ -1,4 +1,4 @@
-Situar el enlace a la página principal de la wiki
+https://github.com/CarlosCruceta/LTAW-Practicas/wiki
 
 ## Documentación
 
