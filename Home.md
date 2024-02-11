@@ -23,8 +23,8 @@ La página principal de esta wiki deberá contener la siguiente información, di
 * Panel lateral índice, desde el que se irán poniendo los enlaces a las documentaciones de las prácticas
 ## Enlaces
 * Enlaces: Recopilación de enlaces externos que consideres imporatntes, relacionados con la información contenida en esta página principal
-## Licencia
-* Licencia: Para indicar las condiciones de uso del material incluido en la documentación. (Ej. yo en mis documentaciones utilizo la licencia libre CC-By-SA)
+## Licencias
+![Licencia](https://github.com/CarlosCruceta/LTAW-Practicas/blob/main/P0/licencia.png)
 
 La wiki se hará usando Markdown. La página principal deberá incluir los siguientes elementos de Markdown:
 
