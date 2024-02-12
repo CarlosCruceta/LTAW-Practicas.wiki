@@ -18,6 +18,15 @@ Aquí voy a documentar mis prácticas de la asignatura de **LTAW**
 * Breve CV sobre ti (no pongas datos personales), pero sí puedes poner enlaces a tus redes sociales u otras páginas personales
 ## Descripción de mi equipo
 * Descripción técnica del equipo que estás usando para la realización de las prácticas: Hardware, S.O, periféricos...
+
+
+| Tipo | Marca | Modelo | Características |
+| ---- | ----- | -------| --------------- |
+| PC
+| Monitor
+| S.O
+| Teclado
+
 * Panel lateral índice, desde el que se irán poniendo los enlaces a las documentaciones de las prácticas
 ## Enlaces de interés
 * Enlaces: Recopilación de enlaces externos que consideres imporatntes, relacionados con la información contenida en esta página principal
