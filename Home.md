@@ -6,13 +6,13 @@ Aquí voy a documentar mis prácticas de la asignatura de **LTAW**
 
 ## Contenidos
 
-[CV](https://github.com/CarlosCruceta/LTAW-Practicas/wiki/Home/_edit#cv)
+[CV](https://github.com/CarlosCruceta/LTAW-Practicas/wiki#cv)
 
-[Descripción de mi equipo](https://github.com/CarlosCruceta/LTAW-Practicas/wiki/Home/_edit#descripci%C3%B3n-de-mi-equipo)
+[Descripción de mi equipo](https://github.com/CarlosCruceta/LTAW-Practicas/wiki#descripci%C3%B3n-de-mi-equipo)
 
-[Enlaces de interés](https://github.com/CarlosCruceta/LTAW-Practicas/wiki/Home/_edit#enlaces-de-inter%C3%A9s)
+[Enlaces de interés](https://github.com/CarlosCruceta/LTAW-Practicas/wiki#enlaces-de-inter%C3%A9s)
 
-[Licencias](https://github.com/CarlosCruceta/LTAW-Practicas/wiki/Home/licencias)
+[Licencias](https://github.com/CarlosCruceta/LTAW-Practicas/wiki#licencias)
 
 ## CV
 * Breve CV sobre ti (no pongas datos personales), pero sí puedes poner enlaces a tus redes sociales u otras páginas personales
