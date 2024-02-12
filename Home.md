@@ -4,17 +4,6 @@ Aquí voy a documentar mis prácticas de la asignatura de **LTAW**
 
 ![Portada](https://github.com/CarlosCruceta/LTAW-Practicas/blob/main/P0/Portada.jpg)
 
-Voy a meter una imagen para probar...
-
-**NOTA**: Como especificaciones me han dicho que **TODAS** las imágenes que ponga en la wiki, las tengo que meter primero en mi repositorio de prácticas...
-
-![Imagen urjc](https://github.com/CarlosCruceta/LTAW-Practicas/blob/main/P0/Logo-urjc.png)
-
-
-La página principal de esta wiki deberá contener la siguiente información, divida en apartados independientes:
-
-* Portada o cabecera general (para saber en qué lugar de la wiki estamos)
-
 ## Contenidos
 
 [CV](https://github.com/CarlosCruceta/LTAW-Practicas/wiki/Home/_edit#cv)
