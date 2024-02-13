@@ -22,7 +22,7 @@ Aquí voy a documentar mis prácticas de la asignatura de **LTAW**
 
 | Categoría | Marca | Modelo | Características |
 | ---- | ----- | -------| --------------- |
-| PC   | ASUS  | TUF Gaming F15 FX506 |Intel® Core™ i5-11400H 2.7 GHz, 8 GB DDR4, 512 GB SSD|
+| PC   | ASUS  | TUF Gaming F15 FX506HF |Intel® Core™ i5-11400H 2.7 GHz, 16 GB DDR4, 512 GB SSD|
 | Monitor | LENOVO | D24-45 | 24" FullHD, 75Hz, 4ms, HDMI, VGA |
 | Teclado |KROM |Kernel TKL | Mecánico, retroiluminado, 0.95 Kg |
 | Ratón |LOGITECH  | G G203 |  RGB, teclas personalizables, sensor de precisión|
@@ -32,7 +32,13 @@ Aquí voy a documentar mis prácticas de la asignatura de **LTAW**
 ## Enlaces de interés
 Aquí podrás encontrar los enlaces de compra a los productos que utilizo en mi equipo para la realización de las prácticas.
 
+* PC: [ASUS  | TUF Gaming F15 FX506HF](https://www.amazon.es/ASUS-TUF-Gaming-F15-FX506HF/dp/B0BRSQ3FYP/ref=asc_df_B0BRSQ3FYP/?tag=googshopes-21&linkCode=df0&hvadid=646825078072&hvpos=&hvnetw=g&hvrand=6067071064821713944&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9049072&hvtargid=pla-2194156494409&psc=1&mcid=c060e258011e3357978e92d766ebec14)
+
+* Monitor: [Lenovo D24-45](https://www.amazon.es/Lenovo-D24-45-Monitor-FreeSync-inclinaci%C3%B3n/dp/B0BY8XQQGS/ref=asc_df_B0BY8XQQGS/?tag=googshopes-21&linkCode=df0&hvadid=646728404593&hvpos=&hvnetw=g&hvrand=4080633998859763322&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9049072&hvtargid=pla-2201828910205&psc=1&mcid=d9e28b740b213fa09acf7a29cbcda161)
+
 * Ratón: [Logitech G G203](https://www.mediamarkt.es/es/product/_raton-gaming-logitech-g-g203-con-cable-8000dpi-botones-personalizables-rgb-lightsync-memoria-integrada-negro-1477868.html)
+
+
 ## Licencias
 ![Licencia](https://github.com/CarlosCruceta/LTAW-Practicas/blob/main/P0/licencia.png)
 
