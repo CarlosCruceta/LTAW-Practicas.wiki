@@ -32,7 +32,7 @@ Aquí voy a documentar mis prácticas de la asignatura de **LTAW**
 ## Enlaces de interés
 Aquí podrás encontrar los enlaces de compra a los productos que utilizo en mi equipo para la realización de las prácticas.
 
-* PC: [ASUS  | TUF Gaming F15 FX506HF](https://www.amazon.es/ASUS-TUF-Gaming-F15-FX506HF/dp/B0BRSQ3FYP/ref=asc_df_B0BRSQ3FYP/?tag=googshopes-21&linkCode=df0&hvadid=646825078072&hvpos=&hvnetw=g&hvrand=6067071064821713944&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9049072&hvtargid=pla-2194156494409&psc=1&mcid=c060e258011e3357978e92d766ebec14)
+* PC: [Asus Tuf Gaming F15 FX506HF](https://www.amazon.es/ASUS-TUF-Gaming-F15-FX506HF/dp/B0BRSQ3FYP/ref=asc_df_B0BRSQ3FYP/?tag=googshopes-21&linkCode=df0&hvadid=646825078072&hvpos=&hvnetw=g&hvrand=6067071064821713944&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9049072&hvtargid=pla-2194156494409&psc=1&mcid=c060e258011e3357978e92d766ebec14)
 
 * Monitor: [Lenovo D24-45](https://www.amazon.es/Lenovo-D24-45-Monitor-FreeSync-inclinaci%C3%B3n/dp/B0BY8XQQGS/ref=asc_df_B0BY8XQQGS/?tag=googshopes-21&linkCode=df0&hvadid=646728404593&hvpos=&hvnetw=g&hvrand=4080633998859763322&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9049072&hvtargid=pla-2201828910205&psc=1&mcid=d9e28b740b213fa09acf7a29cbcda161)
 
