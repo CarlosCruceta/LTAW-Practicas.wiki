@@ -36,6 +36,8 @@ Aquí podrás encontrar los enlaces de compra a los productos que utilizo en mi 
 
 * Monitor: [Lenovo D24-45](https://www.amazon.es/Lenovo-D24-45-Monitor-FreeSync-inclinaci%C3%B3n/dp/B0BY8XQQGS/ref=asc_df_B0BY8XQQGS/?tag=googshopes-21&linkCode=df0&hvadid=646728404593&hvpos=&hvnetw=g&hvrand=4080633998859763322&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9049072&hvtargid=pla-2201828910205&psc=1&mcid=d9e28b740b213fa09acf7a29cbcda161)
 
+* Teclado: [Krom Kernel TKL ](https://www.amazon.es/Krom-Kernel-Tkl-Teclado-Espa%C3%B1ol/dp/B077J2HFD2)
+
 * Ratón: [Logitech G G203](https://www.mediamarkt.es/es/product/_raton-gaming-logitech-g-g203-con-cable-8000dpi-botones-personalizables-rgb-lightsync-memoria-integrada-negro-1477868.html)
 
 
