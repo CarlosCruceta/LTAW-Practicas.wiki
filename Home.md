@@ -1,6 +1,6 @@
 # Bienvenido a mi wiki de LTAW
 
-Aquí voy a documentar mis prácticas de la asignatura de **LTAW**
+Aquí documentaré mis prácticas de la asignatura **LTAW**
 
 ![Portada](https://github.com/CarlosCruceta/LTAW-Practicas/blob/main/P0/Portada.jpg)
 
