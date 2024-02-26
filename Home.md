@@ -15,6 +15,7 @@ Aquí documentaré mis prácticas de la asignatura **LTAW**
 [Licencias](https://github.com/CarlosCruceta/LTAW-Practicas/wiki#licencias)
 
 ## CV
+
 # Sobre mi
 * Breve CV sobre ti (no pongas datos personales), pero sí puedes poner enlaces a tus redes sociales u otras páginas personales
 ## Descripción de mi equipo
