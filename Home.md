@@ -16,7 +16,10 @@ Aquí documentaré mis prácticas de la asignatura **LTAW**
 
 ## CV
 
-# Sobre mi
+### Sobre mi
+
+Soy Carlos, estudiante de telecomunicaciones orientadas a sistemas audiovisuales y multimedia, encontrándome en mi último año de carrera.
+
 * Breve CV sobre ti (no pongas datos personales), pero sí puedes poner enlaces a tus redes sociales u otras páginas personales
 ## Descripción de mi equipo
 * Descripción técnica del equipo que estás usando para la realización de las prácticas: Hardware, S.O, periféricos...
