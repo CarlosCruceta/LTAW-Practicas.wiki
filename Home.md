@@ -27,8 +27,6 @@ Soy Carlos, estudiante de telecomunicaciones orientadas a sistemas audiovisuales
 * JS,HTML y CSS
 * Matlab
 ## Descripción de mi equipo
-* Descripción técnica del equipo que estás usando para la realización de las prácticas: Hardware, S.O, periféricos...
-
 
 | Categoría | Marca | Modelo | Características |
 | ---- | ----- | -------| --------------- |
@@ -38,7 +36,6 @@ Soy Carlos, estudiante de telecomunicaciones orientadas a sistemas audiovisuales
 | Ratón |LOGITECH  | G G203 |  RGB, teclas personalizables, sensor de precisión|
 
 
-* Panel lateral índice, desde el que se irán poniendo los enlaces a las documentaciones de las prácticas
 ## Enlaces de interés
 Aquí podrás encontrar los enlaces de compra a los productos que utilizo en mi equipo para la realización de las prácticas.
 
