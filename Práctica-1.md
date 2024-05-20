@@ -2,7 +2,7 @@
 
 * [Manual de usuario](https://github.com/CarlosCruceta/LTAW-Practicas/wiki/Práctica-1/#Manual-de-usuario)
 * [Documentación técnica](https://github.com/CarlosCruceta/LTAW-Practicas/wiki/Práctica-1/#Documentación-técnica)
-* [Enlace Repositorio P1](https://github.com/CarlosCruceta/LTAW-Practicas/wiki/Práctica-1/#Enalce-Repositorio-P1)
+* [Enlace Repositorio P1](https://github.com/CarlosCruceta/LTAW-Practicas/wiki/Práctica-1/#Enlace-Repositorio-P1)
 
 # Manual de usuario
 En esta práctica he desarrollado una aplicación web que funciona como tienda on-line. La tienda se llama Touch&Groove y ofrece tres productos diferentes. Estos tres productos son máquinas de producción musical digital de uso profesional.
