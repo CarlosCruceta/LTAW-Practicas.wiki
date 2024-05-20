@@ -40,21 +40,38 @@ Además, si introducimos el recurso /ls, que es una puerta trasera, se generará
 * Diseño Front-end avanzado. Se han añadido transicciones y efectos hover para las imágenes y botones mediante css.
 ## Ficheros
 * tienda.js: JS de nuestro servidor, se encarga del backend de la página.
-* index.html: HTML de la página principal.
-* styles.css: CSS de la página principal.
+* index.html: HTML de la página principal sin registrarse.
+* styles.css: CSS de la página principal sin registrarse.
 * error.html: HTML de la página de error 404 Not Found.
 * error.css: CSS de la página de error 404 Not Found.
-* akai.css: CSS de la página del producto Akai MPC X SE.
-* akai.html: HTML de la página del producto Akai MPC X SE.
-* akai.js: JS de la página del producto Akai MPC X SE.
-* maschine.css: CSS de la página del producto NI Maschine MK3.
-* maschine.html: HTML de la página del producto NI Maschine MK3.
-* maschine.js: JS de la página del producto NI Maschine MK3.
-* novation.css: CSS de la página del producto Novation Circuit Tracks.
-* novation.html: HTML de la página del producto Novation Circuit Tracks.
-* novation.js: JS de la página del producto Novation Circuit Tracks.
+* akai.css: CSS de la página del producto Akai MPC X SE sin registrarse.
+* akai.html: HTML de la página del producto Akai MPC X SE sin registrarse.
+* akai.js: JS de la página del producto Akai MPC X SE sin registrarse.
+* maschine.css: CSS de la página del producto NI Maschine MK3 sin registrarse.
+* maschine.html: HTML de la página del producto NI Maschine MK3 sin registrarse.  
+* maschine.js: JS de la página del producto NI Maschine MK3 sin registrarse.
+* novation.css: CSS de la página del producto Novation Circuit Tracks sin registrarse.
+* novation.html: HTML de la página del producto Novation Circuit Tracks sin registrarse.
+* novation.js: JS de la página del producto Novation Circuit Tracks sin registrarse.
 * fonts: Fuentes utilizadas para el estilo de las páginas.
 * imagenes: Imágenes utilizadas en las distintas páginas. 
+* index_user.css: CSS de la página principal tras registrarse.
+* index_user.html: HTML de la página principal tras registrarse.
+* index_user.js: JS de la página principal tras registrarse.
+* login.css: CSS de la página de login.
+* login.html: HTML de la página de login.
+* error_login.css: CSS de la página de fallo de login.
+* error_login.html: HTML de la página de fallo de login.
+* akai_user.html: HTML de la página del producto Akai MPC X SE tras registrarse.
+* akai_user.js: JS de la página del producto Akai MPC X SE tras registrarse.
+* maschine_user.html: HTML de la página del producto NI Maschine MK3 tras registrarse.
+* maschine_user.js: js de la página del producto NI Maschine MK3 tras registrarse.
+* novation_user.html: HTML de la página del producto Novation Circuit Tracks tras registrarse.
+* novation_user.js: JS de la página del producto Novation Circuit Tracks tras registrarse.
+* product_styles.css: CSS de las páginas de los tres productos sin registrarse.
+* user_products_style.css: CSS de las páginas de los tres productos tras registrarse.
+* tienda.json: Base de datos en JSON de la tienda, cuenta con usuarios, productos y pedidos.
+
 
 # Enlace Repositorio P2
 [Enlace Repositorio P2](https://github.com/CarlosCruceta/LTAW-Practicas/tree/main/P2)
