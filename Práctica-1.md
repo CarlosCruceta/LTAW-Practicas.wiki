@@ -1,3 +1,4 @@
+![Portada](https://github.com/CarlosCruceta/LTAW-Practicas/blob/main/P0/P1.jpg)
 # Índice
 
 * [Manual de usuario](https://github.com/CarlosCruceta/LTAW-Practicas/wiki/Práctica-1/#Manual-de-usuario)
