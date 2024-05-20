@@ -18,14 +18,14 @@ Aquí documentaré mis prácticas de la asignatura **LTAW**
 
 ### Sobre mi
 
-Soy Carlos, estudiante de telecomunicaciones orientadas a sistemas audiovisuales y multimedia, encontrándome en mi último año de carrera.
+**Soy Carlos, estudiante de telecomunicaciones orientadas a sistemas audiovisuales y multimedia, encontrándome en mi último año de carrera. Aunque mi interés siempre ha sido especializarme en el área de acústica, también considero muy importante tener unas habilidades sólidas en programación, centrándome en un desarrollo fullstack.**
 ### Idiomas
-* Castellano (Nativo)
-* Inglés (B1)
+* *Castellano (Nativo)*
+* *Inglés (B1)*
 ### Lenguajes de programación
-* Python
-* JS,HTML y CSS
-* Matlab
+* *Python*
+* *JS,HTML y CSS*
+* *Matlab*
 ## Descripción de mi equipo
 
 | Categoría | Marca | Modelo | Características |
@@ -51,11 +51,4 @@ Aquí podrás encontrar los enlaces de compra a los productos que utilizo en mi 
 ## Licencias
 ![Licencia](https://github.com/CarlosCruceta/LTAW-Practicas/blob/main/P0/licencia.png)
 
-La wiki se hará usando Markdown. La página principal deberá incluir los siguientes elementos de Markdown:
 
-* Listas de items
-* Encabezados al menos a 2 niveles
-* Imágenes
-* Enlaces
-* Texto en negrita y en cursiva
-* Al menos una tabla
