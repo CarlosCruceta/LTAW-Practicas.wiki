@@ -15,7 +15,7 @@ Para poder abrir la aplicación, sigue los siguientes pasos:
 
 * Instala Node.js en tu ordenador.
 * Descarga la carpeta P2 del repositorio en local, abre una terminal en ella y escribe "node tienda.js".
-* Introduce en cualquier navegador (Chrome,Firefox,etc...) la URL: http://localhost:9000/
+* Introduce en cualquier navegador (Chrome,Firefox,etc...) la URL: http://localhost:9090/
 
 Una vez estamos dentro de la aplicación podremos observar cada producto con su imagen y precio. Si pasamos el cursor por encima de cualquiera de ellos aparecerá un botón que nos redirigirá a la propia página del producto.
 
