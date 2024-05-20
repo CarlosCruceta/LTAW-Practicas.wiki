@@ -3,6 +3,7 @@
 * [Manual de usuario](https://github.com/CarlosCruceta/LTAW-Practicas/wiki/Práctica-2/#Manual-de-usuario)
 * [Documentación técnica](https://github.com/CarlosCruceta/LTAW-Practicas/wiki/Práctica-2/#Documentación-técnica)
 * [Enlace Repositorio P2](https://github.com/CarlosCruceta/LTAW-Practicas/wiki/Práctica-2/#Enlace-Repositorio-P2)
+* [Licencias](https://github.com/CarlosCruceta/LTAW-Practicas/wiki/Práctica-2/#Licencias)
 
 # Manual de usuario
 En esta práctica he desarrollado una aplicación web que funciona como tienda on-line. Es una mejora de nuestra tienda de la P1 Touch&Groove, la cual amplía sus características. En mi caso, se han añadido las siguientes características:
@@ -75,3 +76,6 @@ Además, si introducimos el recurso /ls, que es una puerta trasera, se generará
 
 # Enlace Repositorio P2
 [Enlace Repositorio P2](https://github.com/CarlosCruceta/LTAW-Practicas/tree/main/P2)
+
+# Licencias
+![Licencia](https://github.com/CarlosCruceta/LTAW-Practicas/blob/main/P0/licencia.png)
